@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KioskApp/KioskApp.vcxproj" Id="6cab109c-7431-4644-9345-546a30ea62d2" />
+</Solution>
