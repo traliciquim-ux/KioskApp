@@ -6,7 +6,7 @@ int selectCategory(string categories[])
 {
     int choice;
 
-    cout << "\n========== MENU CATEGORIES ==========\n";
+    cout << "\n========== PRODUCT CATEGORIES ==========\n";
 
     for (int i = 0; i < 5; i++)
     {
@@ -16,6 +16,15 @@ int selectCategory(string categories[])
     cout << "[0] Proceed to checkout\n";
     cout << "Choose category: ";
     cin >> choice;
+
+    if (cin.fail())
+    {
+        cin.clear();
+        cin.ignore(1000, '\n');
+
+        cout << "Invalid input! Please enter a number.\n";
+        return -2;
+    }
 
     if (choice == 0)
     {
@@ -51,6 +60,15 @@ int selectProduct(int categoryIndex, string products[],
     cout << "[0] Back to categories\n";
     cout << "Choose product: ";
     cin >> choice;
+
+    if (cin.fail())
+    {
+        cin.clear();
+        cin.ignore(1000, '\n');
+
+        cout << "Invalid input! Please enter a number.\n";
+        return -2;
+    }
 
     if (choice == 0)
     {

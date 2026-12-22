@@ -15,7 +15,7 @@ void printReceipt(string cashierName, string method,
 
 
     cout << "\n========================================\n";
-    cout << "             PADeliver po!              \n";
+    cout << "             Athletiq Store              \n";
     cout << "========================================\n";
 
 

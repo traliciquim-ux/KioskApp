@@ -31,7 +31,7 @@ int main(){
 
         cout << "\nWelcome, " << currentCashier << "!\n";
 
-        cout << "\n========== PADeliver po! ==========\n";
+        cout << "\n========== Athletiq Store ==========\n";
 
 
         orderingInterface(categories, products, prices,

@@ -4,14 +4,15 @@
 
 using namespace std;
 
+const int MAX_ACCOUNTS = 10;
+string usernames[MAX_ACCOUNTS] = { "cashierlim", "cashiercabanacan", "cashiercelestino", "cashierremoquillo", "cashierperido" };
+string passwords[MAX_ACCOUNTS] = { "1", "2", "3", "4", "5" };
+string cashiernames[MAX_ACCOUNTS] = { "Travis Lim", "Hanz Cabanacan", "Shiela Celestino", "Aj Remoquillo", "JM Perido" };
+
+
+int totalAccounts = 5;
 string loginInterface() {
-	const int MAX_ACCOUNTS = 10;
-		string usernames[MAX_ACCOUNTS] = { "cashierlim", "cashiercabanacan", "cashiercelestino", "cashierremoquillo", "cashierperido" };
-		string passwords[MAX_ACCOUNTS] = { "1", "2", "3", "4", "5" };
-		string cashiernames[MAX_ACCOUNTS] = { "Travis Lim", "Hanz Cabanacan", "Shiela Celestino", "Aj Remoquillo", "JM Perido" };
 
-
-		int totalAccounts = 5;
 		string choice = "";
 
 		while (choice != "3") {
@@ -75,6 +76,9 @@ string loginInterface() {
 						totalAccounts++;
 						cout << "Account added successfully!\n\n";
 					}
+				}
+				else {
+					cout << "Maximum number of accounts reached!\n\n";
 				}
 
 			}
